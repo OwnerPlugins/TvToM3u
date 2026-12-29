@@ -30,7 +30,7 @@ msgid "Del Line"
 msgstr "Del Lijn"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Export Succes"
 msgstr "Succes exporteren"
@@ -42,7 +42,7 @@ msgid "Ins Line"
 msgstr "Ins-lijn"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Version %s by Lululla"
 msgstr "Versie %s van Lululla"

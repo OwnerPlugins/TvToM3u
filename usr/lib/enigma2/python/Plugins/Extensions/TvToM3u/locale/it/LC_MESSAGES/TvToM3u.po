@@ -27,10 +27,10 @@ msgid "Convert"
 msgstr "Convertire"
 
 msgid "Del Line"
-msgstr "Della Linea"
+msgstr "Elimina linea"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Export Succes"
 msgstr "Esportazione di successo"
@@ -39,7 +39,7 @@ msgid "File Commander - Addon"
 msgstr "File Commander - Componente aggiuntivo"
 
 msgid "Ins Line"
-msgstr "Linea Ins"
+msgstr "Inserisci linea"
 
 msgid "Save"
 msgstr "Salva"

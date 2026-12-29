@@ -45,7 +45,7 @@ msgid "Save"
 msgstr "Сачувај"
 
 msgid "Version %s by Lululla"
-msgstr "Верзија %с од Лулулла"
+msgstr "Верзија %s од Лулулла"
 
 msgid "play/show Files"
 msgstr "пусти/прикажи датотеке"

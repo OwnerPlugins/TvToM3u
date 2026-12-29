@@ -44,7 +44,7 @@ msgid "Save"
 msgstr "ସଞ୍ଚୟ କରନ୍ତୁ |"
 
 msgid "Version %s by Lululla"
-msgstr "ଲୁଲୁଲା ଦ୍ୱାରା ସଂସ୍କରଣ% s |"
+msgstr "ଲୁଲୁଲା ଦ୍ୱାରା ସଂସ୍କରଣ%s |"
 
 msgid "play/show Files"
 msgstr "ଫାଇଲଗୁଡିକ ଚଲାନ୍ତୁ / ଦେଖାନ୍ତୁ |"

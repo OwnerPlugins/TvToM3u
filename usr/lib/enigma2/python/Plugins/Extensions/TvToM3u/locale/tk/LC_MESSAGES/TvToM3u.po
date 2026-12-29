@@ -44,7 +44,7 @@ msgid "Save"
 msgstr "Saklaň"
 
 msgid "Version %s by Lululla"
-msgstr "Lululla tarapyndan% s wersiýasy"
+msgstr "Lululla tarapyndan%s wersiýasy"
 
 msgid "play/show Files"
 msgstr "Faýllary oýnamak / görkezmek"
