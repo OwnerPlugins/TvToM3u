@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='2.1'
-changelog='\nEnigma2 M3U Converter Bouquet\nPorting to PY3'
+version='2.2'
+changelog='- Popup when a new version is available\n- Fixed crash on start; missing pictures added'
 
 TMPPATH=/tmp/TvToM3u-install
 FILEPATH=/tmp/TvToM3u-main.tar.gz

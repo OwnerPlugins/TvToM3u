@@ -39,6 +39,7 @@ from . import (
     tmp_bouquet,
     new_bouquet
 )
+from .updater import UpdateNotifier
 
 """
 #########################################################
@@ -177,6 +178,9 @@ class MenuListSelect(MenuList):
 
 def lista_bouquet():
     iptv_list = []
+    # empty folders are not in the package: create it here
+    if not exists(tmp_bouquet):
+        makedirs(tmp_bouquet)
     with open(new_bouquet, 'w', encoding='UTF-8') as f:
         f.write('NAME Bouquets (TV)\n')
         for iptv_file in sorted(glob.glob('/etc/enigma2/userbouquet.*.tv')):
@@ -327,6 +331,7 @@ class TvToM3u(Screen):
             -1
         )
         self.onLayoutFinish.append(self.layoutFinished)
+        self.onLayoutFinish.append(UpdateNotifier(self).start)
 
     def openVi(self, file):
         from .type_utils import File_Commander
@@ -351,9 +356,10 @@ class TvToM3u(Screen):
         except BaseException:
             pass
         if screenwidth.width() == 2560:
-            res.append(
-                MultiContentEntryPixmapAlphaTest(
-                    pos=(10, 15), size=(24, 24), png=loadPNG(icon)))
+            if exists(icon):
+                res.append(
+                    MultiContentEntryPixmapAlphaTest(
+                        pos=(10, 15), size=(24, 24), png=loadPNG(icon)))
             res.append(
                 MultiContentEntryText(
                     pos=(60, 0),
@@ -362,9 +368,10 @@ class TvToM3u(Screen):
                     text=name,
                     flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER))
         elif screenwidth.width() == 1920:
-            res.append(
-                MultiContentEntryPixmapAlphaTest(
-                    pos=(10, 12), size=(24, 24), png=loadPNG(icon)))
+            if exists(icon):
+                res.append(
+                    MultiContentEntryPixmapAlphaTest(
+                        pos=(10, 12), size=(24, 24), png=loadPNG(icon)))
             res.append(
                 MultiContentEntryText(
                     pos=(60, 0),
@@ -373,9 +380,10 @@ class TvToM3u(Screen):
                     text=name,
                     flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER))
         else:
-            res.append(
-                MultiContentEntryPixmapAlphaTest(
-                    pos=(10, 9), size=(24, 24), png=loadPNG(icon)))
+            if exists(icon):
+                res.append(
+                    MultiContentEntryPixmapAlphaTest(
+                        pos=(10, 9), size=(24, 24), png=loadPNG(icon)))
             res.append(
                 MultiContentEntryText(
                     pos=(60, 0),
@@ -406,7 +414,10 @@ class TvToM3u(Screen):
         self['list'].setList(self.jA)
 
     def keyGreen(self):
-        url = self['list'].getCurrent()[0][1]
+        current = self['list'].getCurrent()
+        if not current:     # no IPTV list on this box
+            return
+        url = current[0][1]
         if url == -1 or url is None:
             return
         else:

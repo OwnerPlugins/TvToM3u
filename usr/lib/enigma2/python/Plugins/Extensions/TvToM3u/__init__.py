@@ -8,7 +8,7 @@ import sys
 import os
 from os.path import dirname
 
-__version__ = "2.1"
+__version__ = "2.2"
 title_plug = '..:: Enigma2 M3U Converter Bouquet V. %s ::..' % __version__
 plugin_path = dirname(sys.modules[__name__].__file__)
 res_plugin_path = plugin_path + '/Skin/'

@@ -1,0 +1,28 @@
+<screen name="TvToM3u" position="center,center" size="2560,1440" title="Main Menu" headergroundColor="#FF000000" backgroundColor="#ff000000" flags="wfNoBorder">
+    <ePixmap position="0,0" size="2560,1440" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/TvToM3u/Skin/bigp.png" scale="stretch" zPosition="-1" alphatest="blend" />
+    <eLabel text="Convert TvToM3u Plugin" position="22,0" size="1800,100" font="cvfont;60" halign="left" valign="center" backgroundColor="#0000ff" transparent="1" zPosition="5" />
+    <widget name="version" position="26,1330" zPosition="3" size="648,100" font="cvfont;48" backgroundColor="#2518252e" transparent="1" foregroundColor="#ffff00" halign="center" />
+    <!-- Text Maintain -->
+    <widget name="status" position="703,1102" size="1778,216" font="cvfont;48" halign="left" foregroundColor="#5dafff" backgroundColor="#10202020" transparent="1" zPosition="3" />
+    <!-- Clock -->
+    <widget source="global.CurrentTime" render="Label" position="2089,-1" size="407,100" font="cvfont; 60" zPosition="5" foregroundColor="#6bbae9" backgroundColor="#202020" halign="center" transparent="1">
+        <convert type="ClockToText">Format %H:%M:%S</convert>
+    </widget>
+    <!-- Lists -->
+    <widget name="list" position="703,424" size="1770,658" foregroundColor="#66ff00" backgroundColor="#303030" scrollbarMode="showNever" enableWrapAround="1" transparent="1" zPosition="5" />
+    <!-- Panel Info -->
+    <eLabel text="Press OK : convert select list IPTV to M3U" position="854,1330" zPosition="3" size="1397,100" font="cvfont;60" halign="left" valign="center" foregroundColor="#ffff00" backgroundColor="#ffffff" transparent="1" />
+    <!-- Button -->
+    
+    <widget name="key_red" position="20,1030" size="650,79" font="cvfont;40" halign="center" valign="center" backgroundColor="#30000000" foregroundColor="#00ffffff" transparent="1" zPosition="1" />
+    <widget name="key_green" position="20,1130" size="650,79" font="cvfont;40" halign="center" valign="center" backgroundColor="#30000000" foregroundColor="#00ffffff" transparent="1" zPosition="1" />
+    <widget name="key_yellow" position="20,1230" size="650,79" font="cvfont;40" halign="center" valign="center" backgroundColor="#30000000" foregroundColor="#00ffffff" transparent="1" zPosition="1" />
+    <eLabel position="20,1114" size="650,8" backgroundColor="#00ff0000" zPosition="4" />
+    <eLabel position="20,1214" size="650,8" backgroundColor="#0000ff00" zPosition="4" />
+    <eLabel position="20,1314" size="650,8" backgroundColor="#00ffff00" zPosition="4" />
+    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/TvToM3u/Skin/logo_corvo.png" scale="stretch" position="704,124" size="1745,285" zPosition="6" alphatest="on" />
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/TvToM3u/Skin/PayPal.png" scale="stretch" position="237,197" size="208,100" zPosition="6" alphatest="blend" />
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/TvToM3u/Skin/qr-codetvs.png" scale="stretch" position="162,376" size="350,350" zPosition="6" alphatest="on" />
+	<widget name="paypal" position="21,756" size="643,249" font="cvfont; 34" halign="center" foregroundColor="#ffffff" backgroundColor="#101010" transparent="1" zPosition="5" />
+	<eLabel position="20,127" size="647,890" backgroundColor="#80000000" cornerRadius="20" zPosition="4" />
+</screen>
