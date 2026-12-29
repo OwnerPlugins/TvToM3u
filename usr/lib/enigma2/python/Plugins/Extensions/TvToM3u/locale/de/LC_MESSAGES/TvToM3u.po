@@ -30,7 +30,7 @@ msgid "Del Line"
 msgstr ""
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Export Succes"
 msgstr "Erfolgreich exportieren"

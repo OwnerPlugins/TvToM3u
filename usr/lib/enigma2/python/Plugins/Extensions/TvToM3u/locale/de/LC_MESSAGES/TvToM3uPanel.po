@@ -26,7 +26,7 @@ msgstr ""
 
 #: plugin.py:179 plugin.py:180 plugin.py:181 plugin.py:185
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 #: plugin.py:303
 #, python-format

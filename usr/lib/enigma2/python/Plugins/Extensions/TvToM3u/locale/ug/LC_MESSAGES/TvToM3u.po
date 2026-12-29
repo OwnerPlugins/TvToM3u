@@ -44,7 +44,7 @@ msgid "Save"
 msgstr "ساقلاش"
 
 msgid "Version %s by Lululla"
-msgstr "Lululla نىڭ% s نەشرى"
+msgstr "Lululla نىڭ%s نەشرى"
 
 msgid "play/show Files"
 msgstr "ھۆججەتلەرنى كۆرسىتىش / كۆرسىتىش"

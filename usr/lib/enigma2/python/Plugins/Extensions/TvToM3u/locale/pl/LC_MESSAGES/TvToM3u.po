@@ -30,7 +30,7 @@ msgid "Del Line"
 msgstr "Linia Del"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Export Succes"
 msgstr "Sukces eksportu"
@@ -42,7 +42,7 @@ msgid "Ins Line"
 msgstr "Linia Ins"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Version %s by Lululla"
 msgstr "Wersja %s autorstwa Lululli"
